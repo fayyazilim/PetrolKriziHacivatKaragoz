@@ -1,0 +1,42 @@
+{
+  "title": "Kara Altının Peşinde - Akademik ve Kurumsal Kaynakça",
+  "lastVerified": "2026-12-05",
+  "notes": "Tüm tarihsel ve makroekonomik olgular uluslararası enerji ve ekonomi kurumlarının resmi yayınlarından doğrulanmıştır. Güncel/anlık petrol fiyatı tahmini kullanılmamıştır.",
+  "sources": [
+    {
+      "id": "opec_history",
+      "institution": "OPEC (Organization of the Petroleum Exporting Countries)",
+      "topic": "OPEC'in kuruluşu (1960 Bağdat Konferansı, kurucu 5 ülke: İran, Irak, Kuveyt, Suudi Arabistan, Venezuela) ve petrol arz koordinasyonu",
+      "url": "https://www.opec.org/opec_web/en/about_us/24.htm",
+      "usedInScenes": ["scene_04", "scene_05"]
+    },
+    {
+      "id": "eia_1973_1979",
+      "institution": "U.S. Energy Information Administration (EIA)",
+      "topic": "1973 ve 1979 petrol şokları, tarihsel petrol arz kesintileri ve küresel enerji piyasası dengeleri",
+      "url": "https://www.eia.gov/",
+      "usedInScenes": ["scene_03", "scene_04", "scene_05", "scene_06"]
+    },
+    {
+      "id": "iea_weo_ev",
+      "institution": "International Energy Agency (IEA)",
+      "topic": "1974'te IEA'nın kuruluşu, ulaştırma ve petrokimyada petrol talebi, World Energy Outlook ve Global EV Outlook kapsamında elektrikli araçlar ile yenilenebilir enerji dönüşümü",
+      "url": "https://www.iea.org/topics/world-energy-outlook",
+      "usedInScenes": ["scene_01", "scene_02", "scene_04", "scene_09", "scene_10"]
+    },
+    {
+      "id": "tcmb_energy_inflation",
+      "institution": "Türkiye Cumhuriyet Merkez Bankası (TCMB)",
+      "topic": "Türkiye'de enerji ithalatının dış ticaret dengesi, cari açık ve enflasyon üzerindeki aktarım mekanizması",
+      "url": "https://www.tcmb.gov.tr/",
+      "usedInScenes": ["scene_07", "scene_08"]
+    },
+    {
+      "id": "imf_turkiye_energy",
+      "institution": "International Monetary Fund (IMF)",
+      "topic": "Enerji ithalatına bağımlılık, dış kırılganlıklar, cari denge ve yenilenebilir enerji yatırımlarının makroekonomik rolü",
+      "url": "https://www.imf.org/en/Countries/TUR",
+      "usedInScenes": ["scene_07", "scene_08", "scene_09"]
+    }
+  ]
+}

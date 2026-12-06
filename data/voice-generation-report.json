@@ -1,0 +1,12 @@
+{
+  "generatedAt": "2026-12-05T10:34:57.049Z",
+  "mode": "manifest",
+  "scenarioValid": true,
+  "stats": {
+    "sceneCount": 10,
+    "dialogueCount": 60,
+    "hacivatCount": 30,
+    "karagozCount": 30,
+    "totalCharacters": 7356
+  }
+}

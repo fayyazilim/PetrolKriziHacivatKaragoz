@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kara Altının Peşinde – Hacivat ve Karagöz</title>
+  <script type="module" crossorigin src="./assets/index-BXEpGv1p.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DVeoJqq0.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- 16:9 Sinematik Gölge Oyunu Sahnesi -->
+    <main id="stage-viewport" class="stage-viewport" aria-label="Hacivat ve Karagöz Gölge Oyunu Sahnesi">
+      <div id="stage-canvas" class="stage-canvas">
+        <!-- Temel Sahne Görseli -->
+        <img
+          src="./assets/stage-lIRflT57.png"
+          alt="Geleneksel Osmanlı Gölge Oyunu Sahnesi"
+          class="stage-bg"
+          draggable="false"
+        />
+
+        <!-- Kandil Işığı ve Parşömen Atmosferi -->
+        <div class="kandil-glow" aria-hidden="true"></div>
+        <div class="parchment-vignette" aria-hidden="true"></div>
+
+        <!-- Üst Sahne Başlığı Kartuşu -->
+        <header id="scene-banner" class="scene-banner" aria-live="polite">
+          <span id="scene-badge" class="scene-badge">SAHNE 1 / 10</span>
+          <h2 id="scene-title" class="scene-title">Açılış ve Petrolün Önemi</h2>
+        </header>
+
+        <!-- Ekonomik Görseller ve SVG Diyagram Katmanı -->
+        <section id="illustrations-layer" class="illustrations-layer" aria-label="Ekonomik Görseller">
+          <div id="illustration-slots" class="illustration-slots"></div>
+          <svg id="diagram-svg" class="diagram-svg" viewBox="0 0 1920 1080" aria-hidden="true"></svg>
+        </section>
+
+        <!-- Karakterler Katmanı (Karagöz Solda, Hacivat Sağda) -->
+        <section id="characters-layer" class="characters-layer" aria-label="Karakterler">
+          <div id="karagoz-wrap" class="character-wrap character-karagoz">
+            <img
+              id="karagoz-img"
+              src="./assets/karagoz-fPolVBal.png"
+              alt="Karagöz"
+              class="character-img"
+              draggable="false"
+            />
+          </div>
+          <div id="hacivat-wrap" class="character-wrap character-hacivat">
+            <img
+              id="hacivat-img"
+              src="./assets/hacivat-Cx067esq.png"
+              alt="Hacivat"
+              class="character-img"
+              draggable="false"
+            />
+          </div>
+        </section>
+
+        <!-- Altyazı Katmanı -->
+        <section id="subtitle-box" class="subtitle-box is-hidden" aria-live="polite">
+          <div id="subtitle-speaker" class="subtitle-speaker">Hacivat</div>
+          <p id="subtitle-text" class="subtitle-text"></p>
+        </section>
+
+        <!-- Geleneksel Perde Geçiş Katmanı -->
+        <div id="curtain-left" class="curtain curtain-left" aria-hidden="true"></div>
+        <div id="curtain-right" class="curtain curtain-right" aria-hidden="true"></div>
+        <div id="fade-overlay" class="fade-overlay" aria-hidden="true"></div>
+
+        <!-- Açılış Jeneriği -->
+        <section id="opening-overlay" class="credits-overlay opening-overlay">
+          <div class="ornament-frame">
+            <div class="ornament-top" aria-hidden="true">❖ ✦ ❖</div>
+            <p class="opening-kicker">Geleneksel Dijital Gölge Oyunu</p>
+            <h1 class="opening-title">KARA ALTININ PEŞİNDE</h1>
+            <p class="opening-subtitle">Hacivat ve Karagöz ile Petrol Krizi ve Küresel Ekonomi</p>
+            <button id="btn-start-show" class="btn-start-show" type="button">
+              ▶ Gösteriyi Başlat
+            </button>
+            <p class="opening-hint">10 Sahne • 60 Replik • Yaklaşık 8.5 Dakika</p>
+            <div class="ornament-bottom" aria-hidden="true">❖ ✦ ❖</div>
+          </div>
+        </section>
+
+        <!-- Kapanış Jeneriği -->
+        <section id="closing-overlay" class="credits-overlay closing-overlay is-hidden">
+          <div class="ornament-frame closing-frame">
+            <div class="ornament-top" aria-hidden="true">❖ ✦ ❖</div>
+            <h2 id="closing-title" class="closing-title">KARA ALTININ PEŞİNDE</h2>
+            <p id="closing-subtitle" class="closing-subtitle">
+              Hacivat ve Karagöz ile Petrol Krizi ve Küresel Ekonomi
+            </p>
+            <div id="closing-meta" class="closing-meta"></div>
+            <div class="closing-sources-wrap">
+              <h3 class="closing-sources-heading">Akademik ve Kurumsal Kaynakça</h3>
+              <ul id="closing-sources-list" class="closing-sources-list"></ul>
+            </div>
+            <button id="btn-replay-show" class="btn-start-show" type="button">
+              ↻ Gösteriyi Tekrar İzle
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Sahne Dışı Modern Oynatma Kontrol Paneli -->
+    <aside id="control-panel" class="control-panel" aria-label="Oynatma Kontrol Paneli">
+      <div class="controls-row controls-main">
+        <div class="controls-group">
+          <button id="btn-play-pause" class="ctrl-btn ctrl-primary" type="button" title="Oynat / Duraklat (Space)">
+            ▶ Başlat
+          </button>
+          <button id="btn-restart" class="ctrl-btn" type="button" title="Baştan Başlat (R)">
+            ⏮ Baştan
+          </button>
+          <button id="btn-prev-scene" class="ctrl-btn" type="button" title="Önceki Sahne (Sol Ok)">
+            ◀ Önceki
+          </button>
+          <button id="btn-next-scene" class="ctrl-btn" type="button" title="Sonraki Sahne (Sağ Ok)">
+            Sonraki ▶
+          </button>
+          <select id="scene-select" class="scene-select" aria-label="Sahne Seçimi"></select>
+        </div>
+
+        <div class="timeline-group">
+          <span id="time-elapsed" class="time-label">00:00</span>
+          <input
+            id="timeline-slider"
+            class="timeline-slider"
+            type="range"
+            min="0"
+            max="100"
+            step="0.1"
+            value="0"
+            aria-label="Zaman Çizelgesi"
+          />
+          <span id="time-total" class="time-label">00:00</span>
+        </div>
+
+        <div class="controls-group">
+          <label class="volume-wrap" title="Ses Seviyesi (M ile sessize al)">
+            <button id="btn-mute" class="ctrl-btn ctrl-icon" type="button" aria-label="Sessize Al">🔊</button>
+            <input
+              id="volume-slider"
+              class="volume-slider"
+              type="range"
+              min="0"
+              max="1"
+              step="0.05"
+              value="0.9"
+              aria-label="Ses Seviyesi"
+            />
+          </label>
+          <button id="btn-music" class="ctrl-btn is-active" type="button" title="Arka Plan Müziği Aç/Kapat">
+            🎵 Müzik: Açık
+          </button>
+          <button id="btn-subtitles" class="ctrl-btn is-active" type="button" title="Altyazı Aç/Kapat">
+            💬 Altyazı: Açık
+          </button>
+          <button id="btn-fullscreen" class="ctrl-btn" type="button" title="Tam Ekran (F)">
+            ⛶ Tam Ekran
+          </button>
+          <button id="btn-record-mode" class="ctrl-btn ctrl-accent" type="button" title="OBS Kayıt Modu (Çıkış: ESC)">
+            ⏺ Kayıt Modu
+          </button>
+        </div>
+      </div>
+
+      <div class="controls-row controls-status">
+        <span id="status-text" class="status-text">Hazır — Başlatmak için tıklayın veya Space tuşuna basın.</span>
+        <span class="shortcuts-hint">
+          Kısayollar: Space (Oynat/Duraklat) • ←/→ (Sahne) • F (Tam Ekran) • M (Sessiz) • R (Baştan) • ESC (Kayıt Çıkışı)
+        </span>
+      </div>
+    </aside>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,1207 @@
+{
+  "generatedAt": "2026-12-05T10:34:57.048Z",
+  "modelId": "eleven_multilingual_v2",
+  "totalItems": 60,
+  "items": [
+    {
+      "sceneId": "scene_01",
+      "dialogueId": "s01_d001",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene01_001_hacivat.mp3",
+      "durationSeconds": 7.602,
+      "fileSize": 122087,
+      "textHash": "200c58717d71dd40b44a37060cee33c8ea28335aafd3ba0b746809555b02a113",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.981Z"
+    },
+    {
+      "sceneId": "scene_01",
+      "dialogueId": "s01_d002",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene01_002_karagoz.mp3",
+      "durationSeconds": 6.766,
+      "fileSize": 108712,
+      "textHash": "cff85a16b30a0170e78a31949bbd5ab531faf10658780d85455d6360e761a19c",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.983Z"
+    },
+    {
+      "sceneId": "scene_01",
+      "dialogueId": "s01_d003",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene01_003_hacivat.mp3",
+      "durationSeconds": 8.255,
+      "fileSize": 132536,
+      "textHash": "0aaaf6572c42ad0a2ea64401a6ac48a92db24495210c1ba68ef2a28495464216",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.985Z"
+    },
+    {
+      "sceneId": "scene_01",
+      "dialogueId": "s01_d004",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene01_004_karagoz.mp3",
+      "durationSeconds": 7.367,
+      "fileSize": 118325,
+      "textHash": "ea2b9cc23380c7bfad9330ec285cbf41c1047a0f8f9996c4d12a117a3ce9b133",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.986Z"
+    },
+    {
+      "sceneId": "scene_01",
+      "dialogueId": "s01_d005",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene01_005_hacivat.mp3",
+      "durationSeconds": 6.922,
+      "fileSize": 111220,
+      "textHash": "5af7e64c3ac696ffb74415a25cbb6f0ffc7f13c7886751e6f65ed64448755ee5",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.987Z"
+    },
+    {
+      "sceneId": "scene_01",
+      "dialogueId": "s01_d006",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene01_006_karagoz.mp3",
+      "durationSeconds": 7.34,
+      "fileSize": 117907,
+      "textHash": "3fcbd5d4db8b5aa788c9df8da7d986fd0d4d4ee2c42596d30c06909992b6cafa",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.988Z"
+    },
+    {
+      "sceneId": "scene_02",
+      "dialogueId": "s02_d001",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene02_001_hacivat.mp3",
+      "durationSeconds": 7.34,
+      "fileSize": 117907,
+      "textHash": "389a8d6505b940841a4b9295a6bbb0156018c820c0318ddd6b1884f851beef76",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.989Z"
+    },
+    {
+      "sceneId": "scene_02",
+      "dialogueId": "s02_d002",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene02_002_karagoz.mp3",
+      "durationSeconds": 7.184,
+      "fileSize": 115399,
+      "textHash": "41468b790e48a7a973e17c43bd53adc94a4a3cefdd8e41b507980f95fdcd9553",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.989Z"
+    },
+    {
+      "sceneId": "scene_02",
+      "dialogueId": "s02_d003",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene02_003_hacivat.mp3",
+      "durationSeconds": 9.091,
+      "fileSize": 145910,
+      "textHash": "3abb28b24bdbeaea02e17ce77f0b9234747241b662df20729843004898ae39e6",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.990Z"
+    },
+    {
+      "sceneId": "scene_02",
+      "dialogueId": "s02_d004",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene02_004_karagoz.mp3",
+      "durationSeconds": 6.922,
+      "fileSize": 111220,
+      "textHash": "f7056f0f5eb64aa3799f619235bf4e8453f68827ea6b1f209a3d857ce2a572aa",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.991Z"
+    },
+    {
+      "sceneId": "scene_02",
+      "dialogueId": "s02_d005",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene02_005_hacivat.mp3",
+      "durationSeconds": 7.419,
+      "fileSize": 119161,
+      "textHash": "88bf584c703b2f0db3159f8a14fe6801dfafd5d3a8fdc68f482cf6ec8bff74fb",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.992Z"
+    },
+    {
+      "sceneId": "scene_02",
+      "dialogueId": "s02_d006",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene02_006_karagoz.mp3",
+      "durationSeconds": 7.34,
+      "fileSize": 117907,
+      "textHash": "87844569063bf3a0ef5a50c74151a5c81571e940208d21fe35d46b313a54b7b8",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.993Z"
+    },
+    {
+      "sceneId": "scene_03",
+      "dialogueId": "s03_d001",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene03_001_karagoz.mp3",
+      "durationSeconds": 7.236,
+      "fileSize": 116235,
+      "textHash": "f3a16af2fdd05deb8dfd1aab11111cfffd86d8e17939225a6f776c2d3f61cac4",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.994Z"
+    },
+    {
+      "sceneId": "scene_03",
+      "dialogueId": "s03_d002",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene03_002_hacivat.mp3",
+      "durationSeconds": 8.359,
+      "fileSize": 134207,
+      "textHash": "df25c6bd54f4f9d14ffe763f0addcb44f3fa9362e847cadb0961522e22ff2cb0",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.995Z"
+    },
+    {
+      "sceneId": "scene_03",
+      "dialogueId": "s03_d003",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene03_003_karagoz.mp3",
+      "durationSeconds": 7.34,
+      "fileSize": 117907,
+      "textHash": "7a8d8bafb760d3b04e08dd714184c486e5e66104a19ed66b0379c7f2384b3f89",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.996Z"
+    },
+    {
+      "sceneId": "scene_03",
+      "dialogueId": "s03_d004",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene03_004_hacivat.mp3",
+      "durationSeconds": 8.124,
+      "fileSize": 130446,
+      "textHash": "f62320e63477ca7e5efd9cded08a1ea264e40f94f1590bbcaac9e70dc4166a6d",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.997Z"
+    },
+    {
+      "sceneId": "scene_03",
+      "dialogueId": "s03_d005",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene03_005_karagoz.mp3",
+      "durationSeconds": 6.217,
+      "fileSize": 99935,
+      "textHash": "fcf4cf5ee3f5439d469ef4ffa2f47798264ec5a1e4d2ac63b060b06750ce6fe7",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.998Z"
+    },
+    {
+      "sceneId": "scene_03",
+      "dialogueId": "s03_d006",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene03_006_hacivat.mp3",
+      "durationSeconds": 8.359,
+      "fileSize": 134207,
+      "textHash": "e4e19cbf1b8d102e85ebbc3a7f11ae9173125365b660e64a315d8846bb501d12",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:56.999Z"
+    },
+    {
+      "sceneId": "scene_04",
+      "dialogueId": "s04_d001",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene04_001_hacivat.mp3",
+      "durationSeconds": 9.195,
+      "fileSize": 147582,
+      "textHash": "82f0dee3d6492d89f0f8df1611b548fcdf5cd5e468fae38e516b99cdb113e01e",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.001Z"
+    },
+    {
+      "sceneId": "scene_04",
+      "dialogueId": "s04_d002",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene04_002_karagoz.mp3",
+      "durationSeconds": 7.34,
+      "fileSize": 117907,
+      "textHash": "e5435187a9fd2e5aa119f6b141f62227aaa05e34e2272f4c95c3becb0d4b8883",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.002Z"
+    },
+    {
+      "sceneId": "scene_04",
+      "dialogueId": "s04_d003",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene04_003_hacivat.mp3",
+      "durationSeconds": 8.96,
+      "fileSize": 143821,
+      "textHash": "d4e8e88ac6507e749f20453a092fd12a27d914488223ba8d5ebe539e65596f1b",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.003Z"
+    },
+    {
+      "sceneId": "scene_04",
+      "dialogueId": "s04_d004",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene04_004_karagoz.mp3",
+      "durationSeconds": 7.654,
+      "fileSize": 122923,
+      "textHash": "7f995752b5531cc6d4df5469568e52b1e0515b2f3cd182d180fcbd08645c3deb",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.004Z"
+    },
+    {
+      "sceneId": "scene_04",
+      "dialogueId": "s04_d005",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene04_005_hacivat.mp3",
+      "durationSeconds": 9.691,
+      "fileSize": 155523,
+      "textHash": "a7a0c4facda587bd67f69d4e7c0790a690b4870fe9d3e68a2fc0e2b96a2c6812",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.005Z"
+    },
+    {
+      "sceneId": "scene_04",
+      "dialogueId": "s04_d006",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene04_006_karagoz.mp3",
+      "durationSeconds": 8.385,
+      "fileSize": 134625,
+      "textHash": "8dc5e0a51a5c336bbbd6977717412720f93fb3b443a88131e42dc7729b7ecb64",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.006Z"
+    },
+    {
+      "sceneId": "scene_05",
+      "dialogueId": "s05_d001",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene05_001_karagoz.mp3",
+      "durationSeconds": 7.236,
+      "fileSize": 116235,
+      "textHash": "6c83a1229bfda37dedfc8170bc0c18c887aa83232fb0fe0b2492bbae7da9c184",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.008Z"
+    },
+    {
+      "sceneId": "scene_05",
+      "dialogueId": "s05_d002",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene05_002_hacivat.mp3",
+      "durationSeconds": 8.438,
+      "fileSize": 135461,
+      "textHash": "ae6df272c907c13a07c9e1b2288a9153f6b0daeabf4008b851cd8d5a5fd8b1e7",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.010Z"
+    },
+    {
+      "sceneId": "scene_05",
+      "dialogueId": "s05_d003",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene05_003_karagoz.mp3",
+      "durationSeconds": 6.583,
+      "fileSize": 105786,
+      "textHash": "06f65b68dec23786aa47f14853262e10662b2800f4e9df9e7238fcee481dee00",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.011Z"
+    },
+    {
+      "sceneId": "scene_05",
+      "dialogueId": "s05_d004",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene05_004_hacivat.mp3",
+      "durationSeconds": 8.777,
+      "fileSize": 140895,
+      "textHash": "a9402aaa6083a18319a70c8f3ea3c7d7dcfe45883265c977837877214b7fcbe9",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.013Z"
+    },
+    {
+      "sceneId": "scene_05",
+      "dialogueId": "s05_d005",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene05_005_karagoz.mp3",
+      "durationSeconds": 8.438,
+      "fileSize": 135461,
+      "textHash": "2ac314721b9c07ce07eee83d5393bc0f0df8114d367d7e7fa10832c5a9fe8032",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.015Z"
+    },
+    {
+      "sceneId": "scene_05",
+      "dialogueId": "s05_d006",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene05_006_hacivat.mp3",
+      "durationSeconds": 8.02,
+      "fileSize": 128774,
+      "textHash": "b54716cdb90342a9ad5976b4a67785ff202ed79d5fce830063f157369860e15f",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.016Z"
+    },
+    {
+      "sceneId": "scene_06",
+      "dialogueId": "s06_d001",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene06_001_karagoz.mp3",
+      "durationSeconds": 6.531,
+      "fileSize": 104950,
+      "textHash": "cd3e1e10d3ba217ed33f08ecf278a1902f00271b07f646944819be1cdd42fd57",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.017Z"
+    },
+    {
+      "sceneId": "scene_06",
+      "dialogueId": "s06_d002",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene06_002_hacivat.mp3",
+      "durationSeconds": 6.713,
+      "fileSize": 107876,
+      "textHash": "4bfd7c6d87ca3ba41cefba978f10ae4beb59a5d330c54036669f8a0ff0d5b150",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.019Z"
+    },
+    {
+      "sceneId": "scene_06",
+      "dialogueId": "s06_d003",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene06_003_karagoz.mp3",
+      "durationSeconds": 7.053,
+      "fileSize": 113310,
+      "textHash": "e25aa8906526ba3957fddf0c95829d59b91c4170eae205376ee7e6e032bcf1df",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.020Z"
+    },
+    {
+      "sceneId": "scene_06",
+      "dialogueId": "s06_d004",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene06_004_hacivat.mp3",
+      "durationSeconds": 9.639,
+      "fileSize": 154687,
+      "textHash": "fc9b07d474ff0654f0f8ecc5455968861093b0d48785173186fafcc9cf8afb22",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.021Z"
+    },
+    {
+      "sceneId": "scene_06",
+      "dialogueId": "s06_d005",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene06_005_karagoz.mp3",
+      "durationSeconds": 7.419,
+      "fileSize": 119161,
+      "textHash": "2019a7911b2cafeb01aac911d919e166e61f316c97c20bf7c522457960d5a0a4",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.022Z"
+    },
+    {
+      "sceneId": "scene_06",
+      "dialogueId": "s06_d006",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene06_006_hacivat.mp3",
+      "durationSeconds": 6.635,
+      "fileSize": 106622,
+      "textHash": "dbac07e401943426ea464aec82796cc9794e513cd3169d40dbaa0239e28f849c",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.023Z"
+    },
+    {
+      "sceneId": "scene_07",
+      "dialogueId": "s07_d001",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene07_001_hacivat.mp3",
+      "durationSeconds": 8.673,
+      "fileSize": 139223,
+      "textHash": "69a3e6bf5b87685e12475577020fa1438d12f14df8a4a9bfeb6a98b96bd4f1b1",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.024Z"
+    },
+    {
+      "sceneId": "scene_07",
+      "dialogueId": "s07_d002",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene07_002_karagoz.mp3",
+      "durationSeconds": 7.131,
+      "fileSize": 114563,
+      "textHash": "d0a67f0a5a49334b9c379fc0c4719cb4a244c7d8935da1980c5a0a57702847ea",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.025Z"
+    },
+    {
+      "sceneId": "scene_07",
+      "dialogueId": "s07_d003",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene07_003_hacivat.mp3",
+      "durationSeconds": 7.602,
+      "fileSize": 122087,
+      "textHash": "1178e135ced5a3c34bbf3d0676a3eac02aa23264d8f80ed49c040035cf971b8e",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.027Z"
+    },
+    {
+      "sceneId": "scene_07",
+      "dialogueId": "s07_d004",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene07_004_karagoz.mp3",
+      "durationSeconds": 7.288,
+      "fileSize": 117071,
+      "textHash": "e201925297d3d40ba0409d262e2f3cb1c39522abafdea97b9f24ba51c798f395",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.028Z"
+    },
+    {
+      "sceneId": "scene_07",
+      "dialogueId": "s07_d005",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene07_005_hacivat.mp3",
+      "durationSeconds": 8.62,
+      "fileSize": 138387,
+      "textHash": "e0e16d78ee90ef8a908ef4fc433a2711d7f5ba47eae3af83ecc9ecd7d5a5abfb",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.029Z"
+    },
+    {
+      "sceneId": "scene_07",
+      "dialogueId": "s07_d006",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene07_006_karagoz.mp3",
+      "durationSeconds": 7.419,
+      "fileSize": 119161,
+      "textHash": "775147964cade11e045a87abbcde5519e6bffc9c445d9bcb5817cabd1fc47364",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.030Z"
+    },
+    {
+      "sceneId": "scene_08",
+      "dialogueId": "s08_d001",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene08_001_karagoz.mp3",
+      "durationSeconds": 6.113,
+      "fileSize": 98263,
+      "textHash": "aacef591eae8f5355664a365bb0c5a9d68f1d8cb318c8de85eabf6e2df0484a4",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.031Z"
+    },
+    {
+      "sceneId": "scene_08",
+      "dialogueId": "s08_d002",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene08_002_hacivat.mp3",
+      "durationSeconds": 9.012,
+      "fileSize": 144656,
+      "textHash": "522864e1b058305a3a9abb2aac0302957664e268c258e5e39e263a81fcc89502",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.032Z"
+    },
+    {
+      "sceneId": "scene_08",
+      "dialogueId": "s08_d003",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene08_003_karagoz.mp3",
+      "durationSeconds": 6.504,
+      "fileSize": 104532,
+      "textHash": "65d90afb704379d9f050e5173079a4a84a11462e31063d3af2c92dcb82e4fa26",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.033Z"
+    },
+    {
+      "sceneId": "scene_08",
+      "dialogueId": "s08_d004",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene08_004_hacivat.mp3",
+      "durationSeconds": 10.449,
+      "fileSize": 167644,
+      "textHash": "2213ac56d04a74ef91a7767f42559bee9a4e6b35b03d9a1c15938eeb43361efc",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.034Z"
+    },
+    {
+      "sceneId": "scene_08",
+      "dialogueId": "s08_d005",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene08_005_karagoz.mp3",
+      "durationSeconds": 7.34,
+      "fileSize": 117907,
+      "textHash": "ceb02f21dfc69d9299638bec92735490b8eb8b9ab8f677a40e83fd8f637a39fa",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.035Z"
+    },
+    {
+      "sceneId": "scene_08",
+      "dialogueId": "s08_d006",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene08_006_hacivat.mp3",
+      "durationSeconds": 8.176,
+      "fileSize": 131282,
+      "textHash": "8dbf191495d73bdde61af522d832f574772e587708d3e5926abcee6ceb46b5a2",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.036Z"
+    },
+    {
+      "sceneId": "scene_09",
+      "dialogueId": "s09_d001",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene09_001_karagoz.mp3",
+      "durationSeconds": 6.034,
+      "fileSize": 97009,
+      "textHash": "e52c7004d8864b51be37cd9e2e43105a6d1eb257c3dc29918620a594728977bb",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.037Z"
+    },
+    {
+      "sceneId": "scene_09",
+      "dialogueId": "s09_d002",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene09_002_hacivat.mp3",
+      "durationSeconds": 7.184,
+      "fileSize": 115399,
+      "textHash": "d05ae09b150a4792f2c3c9b794b9ce8d3904c85ba48e10631806a967e9890d7d",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.038Z"
+    },
+    {
+      "sceneId": "scene_09",
+      "dialogueId": "s09_d003",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene09_003_karagoz.mp3",
+      "durationSeconds": 6.766,
+      "fileSize": 108712,
+      "textHash": "2bc2bb9d944a0b5a40a970dcb36b2b1de57d360eaf6d997584bcf109e5769361",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.039Z"
+    },
+    {
+      "sceneId": "scene_09",
+      "dialogueId": "s09_d004",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene09_004_hacivat.mp3",
+      "durationSeconds": 10.057,
+      "fileSize": 161375,
+      "textHash": "d1b6f23830047bdb9704312657aea699f23f51685ba7cb64875e6cc55f13a4fe",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.040Z"
+    },
+    {
+      "sceneId": "scene_09",
+      "dialogueId": "s09_d005",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene09_005_karagoz.mp3",
+      "durationSeconds": 7.784,
+      "fileSize": 125012,
+      "textHash": "21602c361037b990f051dac75922ce27d8eb48d643c9c408f2b2b2d04fc6d6d3",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.041Z"
+    },
+    {
+      "sceneId": "scene_09",
+      "dialogueId": "s09_d006",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene09_006_hacivat.mp3",
+      "durationSeconds": 8.202,
+      "fileSize": 131700,
+      "textHash": "1760ce7c21105f30ee0c06a435b0381aa5f84112886a189f745d6809f0d7fd6c",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.042Z"
+    },
+    {
+      "sceneId": "scene_10",
+      "dialogueId": "s10_d001",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene10_001_hacivat.mp3",
+      "durationSeconds": 9.012,
+      "fileSize": 144656,
+      "textHash": "a043a208e7dbf61fb98d0d329f3f02377cef240e8de95fdee4fd55e29aadf007",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.042Z"
+    },
+    {
+      "sceneId": "scene_10",
+      "dialogueId": "s10_d002",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene10_002_karagoz.mp3",
+      "durationSeconds": 7.706,
+      "fileSize": 123758,
+      "textHash": "900a73ab33b48665de2bd9f12c9fabf361fb05d8bfca553465289379f4d49953",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.043Z"
+    },
+    {
+      "sceneId": "scene_10",
+      "dialogueId": "s10_d003",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene10_003_hacivat.mp3",
+      "durationSeconds": 6.87,
+      "fileSize": 110384,
+      "textHash": "05439d0960d06f8105150fd5f2e068878664192f216415df9ce79317061c00ab",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.044Z"
+    },
+    {
+      "sceneId": "scene_10",
+      "dialogueId": "s10_d004",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene10_004_karagoz.mp3",
+      "durationSeconds": 7.131,
+      "fileSize": 114563,
+      "textHash": "86214e5d5b090b774478b5d5c4b50e91e4be162defa3f7f9350a1304b8b966fc",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.045Z"
+    },
+    {
+      "sceneId": "scene_10",
+      "dialogueId": "s10_d005",
+      "character": "hacivat",
+      "audioPath": "assets/voices/scene10_005_hacivat.mp3",
+      "durationSeconds": 7.105,
+      "fileSize": 114145,
+      "textHash": "ec090be020a57889648cd5b8a2a0b6e70545272662ab6cfbe61a4a71f111ccc1",
+      "voiceId": "hnSHfFgAKOOWOJMMP9JS",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.65,
+        "similarity_boost": 0.75,
+        "style": 0.35,
+        "speed": 0.95,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.046Z"
+    },
+    {
+      "sceneId": "scene_10",
+      "dialogueId": "s10_d006",
+      "character": "karagoz",
+      "audioPath": "assets/voices/scene10_006_karagoz.mp3",
+      "durationSeconds": 6.766,
+      "fileSize": 108712,
+      "textHash": "7d5aacf76b7511e2f4592f04cde7cd22d0a652a9a34b41b94ea4007a4b73e05d",
+      "voiceId": "YG516vxpoC990cynQAEA",
+      "model": "eleven_multilingual_v2",
+      "voiceSettings": {
+        "stability": 0.4,
+        "similarity_boost": 0.75,
+        "style": 0.65,
+        "speed": 1.05,
+        "use_speaker_boost": true
+      },
+      "generationStatus": "generated",
+      "updatedAt": "2026-12-05T10:34:57.047Z"
+    }
+  ]
+}

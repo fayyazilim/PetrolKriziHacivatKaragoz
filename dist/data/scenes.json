@@ -1,0 +1,594 @@
+{
+  "title": "Kara Altının Peşinde",
+  "subject": "Petrol krizi ve petrolün küresel ekonomi üzerindeki rolü",
+  "genre": "Eğitici, akademik açıdan doğru, mizahi geleneksel Türk gölge oyunu",
+  "estimatedDurationMinutes": 8,
+  "scenes": [
+    {
+      "id": "scene_01",
+      "title": "Açılış ve Petrolün Önemi",
+      "description": "Hacivat ile Karagöz perdeye çıkar; petrolün neden 'kara altın' olarak anıldığı ve modern ekonomideki temel yeri tanıtılır.",
+      "background": "assets/backgrounds/stage.png",
+      "characters": [
+        "assets/characters/hacivat.png",
+        "assets/characters/karagoz.png"
+      ],
+      "illustrations": [
+        "assets/illustrations/oil-barrel.png",
+        "assets/illustrations/world-map.png"
+      ],
+      "dialogues": [
+        {
+          "id": "s01_d001",
+          "character": "hacivat",
+          "text": "Hoş geldiniz sefalar getirdiniz! Bugün perdemizde dünya ekonomisinin kalbinde atan kara altını, yani petrolü konuşacağız.",
+          "audio": "assets/voices/scene01_001_hacivat.mp3",
+          "animation": "hacivat_greet"
+        },
+        {
+          "id": "s01_d002",
+          "character": "karagoz",
+          "text": "Aman Hacı Cavcav, kara altın deyince benim aklıma mangalda unutulmuş kömür geliyor! Altının karası mı olurmuş?",
+          "audio": "assets/voices/scene01_002_karagoz.mp3",
+          "animation": "karagoz_laugh"
+        },
+        {
+          "id": "s01_d003",
+          "character": "hacivat",
+          "text": "Latife etme Karagözüm. Petrol, yalnızca bir yakıt değil; sanayiden ulaşıma, ticaretten diplomasiye kadar küresel düzenin anahtarıdır.",
+          "audio": "assets/voices/scene01_003_hacivat.mp3",
+          "animation": "hacivat_explain"
+        },
+        {
+          "id": "s01_d004",
+          "character": "karagoz",
+          "text": "Desene bizim mahallenin bakkalı bile petrolle dönüyor! Peki Hacı Cavcav, bu siyah sıvı olmasa hayatımız durur mu yani?",
+          "audio": "assets/voices/scene01_004_karagoz.mp3",
+          "animation": "karagoz_curious"
+        },
+        {
+          "id": "s01_d005",
+          "character": "hacivat",
+          "text": "Uluslararası Enerji Ajansı verilerine göre petrol, bugün hâlâ küresel enerji arzının en büyük tekil kaynağını oluşturuyor.",
+          "audio": "assets/voices/scene01_005_hacivat.mp3",
+          "animation": "hacivat_point_map"
+        },
+        {
+          "id": "s01_d006",
+          "character": "karagoz",
+          "text": "Vay canına! Demek ki cebimizdeki paradan mutfaktaki tencereye kadar her şeyin ucu bu varillere dayanıyor. Anlat bakalım!",
+          "audio": "assets/voices/scene01_006_karagoz.mp3",
+          "animation": "karagoz_nod"
+        }
+      ]
+    },
+    {
+      "id": "scene_02",
+      "title": "Petrolün Kullanım Alanları",
+      "description": "Ham petrolün rafinerilerde işlenmesi ve benzin dışında plastikten gübreye kadar günlük hayattaki gizli kullanım alanları anlatılır.",
+      "background": "assets/backgrounds/stage.png",
+      "characters": [
+        "assets/characters/hacivat.png",
+        "assets/characters/karagoz.png"
+      ],
+      "illustrations": [
+        "assets/illustrations/refinery.png",
+        "assets/illustrations/fuel-pump.png",
+        "assets/illustrations/factory.png"
+      ],
+      "dialogues": [
+        {
+          "id": "s02_d001",
+          "character": "hacivat",
+          "text": "Ham petrol yer altından çıktığı gibi kullanılmaz Karagözüm. Önce rafinerilerde ısıtılıp damıtılarak farklı ürünlere ayrıştırılır.",
+          "audio": "assets/voices/scene02_001_hacivat.mp3",
+          "animation": "hacivat_explain"
+        },
+        {
+          "id": "s02_d002",
+          "character": "karagoz",
+          "text": "Biliyorum onu! Arabaya benzin, kamyona motorin, uçağa jet yakıtı! Benim eski dolmuş da mazot kokusunu alınca keyifleniyor.",
+          "audio": "assets/voices/scene02_002_karagoz.mp3",
+          "animation": "karagoz_excited"
+        },
+        {
+          "id": "s02_d003",
+          "character": "hacivat",
+          "text": "Doğru ama sadece ulaşım değil! Petrokimya tesislerinde plastikler, yapay gübreler, deterjanlar ve ilaç hammaddeleri de petrolden üretilir.",
+          "audio": "assets/voices/scene02_003_hacivat.mp3",
+          "animation": "hacivat_gesture"
+        },
+        {
+          "id": "s02_d004",
+          "character": "karagoz",
+          "text": "Ne diyorsun yahu! Yani sabah yüzümü yıkadığım sabun kabından ayağımdaki terliğe kadar her yer petrol müymüş?",
+          "audio": "assets/voices/scene02_004_karagoz.mp3",
+          "animation": "karagoz_surprised"
+        },
+        {
+          "id": "s02_d005",
+          "character": "hacivat",
+          "text": "Tam isabet! Hatta asfalt yollar, ambalajlar ve tekstil elyafları bile petrol türevidir. Bu yüzden sanayi petrolsüz düşünemez.",
+          "audio": "assets/voices/scene02_005_hacivat.mp3",
+          "animation": "hacivat_confirm"
+        },
+        {
+          "id": "s02_d006",
+          "character": "karagoz",
+          "text": "Eyvahlar olsun, desene biz farkında olmadan her gün biraz petrolle haşır neşiriz! Neyse ki içmeye kalkmıyoruz.",
+          "audio": "assets/voices/scene02_006_karagoz.mp3",
+          "animation": "karagoz_laugh"
+        }
+      ]
+    },
+    {
+      "id": "scene_03",
+      "title": "Petrol Fiyatlarının Arz ve Talep İlişkisi",
+      "description": "Petrol fiyatlarının nasıl oluştuğu; üretim miktarı (arz) ile küresel ekonomik büyüme ve tüketim (talep) arasındaki denge açıklanır.",
+      "background": "assets/backgrounds/stage.png",
+      "characters": [
+        "assets/characters/hacivat.png",
+        "assets/characters/karagoz.png"
+      ],
+      "illustrations": [
+        "assets/illustrations/oil-pump.png",
+        "assets/illustrations/oil-barrel.png"
+      ],
+      "dialogues": [
+        {
+          "id": "s03_d001",
+          "character": "karagoz",
+          "text": "Hacı Cavcav, bir şeyi hiç anlamıyorum. Bu petrolün fiyatı neden durup dururken bir aşağı bir yukarı zıplayıp duruyor?",
+          "audio": "assets/voices/scene03_001_karagoz.mp3",
+          "animation": "karagoz_confused"
+        },
+        {
+          "id": "s03_d002",
+          "character": "hacivat",
+          "text": "İktisadın temel kuralı işler Karagözüm: Arz ve talep dengesi. Kuyulardan çıkan miktar arzı, dünyanın tüketim isteği ise talebi gösterir.",
+          "audio": "assets/voices/scene03_002_hacivat.mp3",
+          "animation": "hacivat_explain"
+        },
+        {
+          "id": "s03_d003",
+          "character": "karagoz",
+          "text": "Ha, bizim semt pazarı gibi desene! Kiraz az çıkıp müşteri çok olunca fiyat uçar, karpuz tarlada bollaşınca ucuzlar.",
+          "audio": "assets/voices/scene03_003_karagoz.mp3",
+          "animation": "karagoz_aha"
+        },
+        {
+          "id": "s03_d004",
+          "character": "hacivat",
+          "text": "Aynen öyle! Küresel ekonomi büyüyüp fabrikalar hızlandığında talep artar ve fiyat yükselir. Durgunluk dönemlerinde ise talep düşer.",
+          "audio": "assets/voices/scene03_004_hacivat.mp3",
+          "animation": "hacivat_confirm"
+        },
+        {
+          "id": "s03_d005",
+          "character": "karagoz",
+          "text": "Peki insanlar benzin pahalandı diye hemen yürümeye mi başlıyor? Mecburen yine depoyu dolduruyoruz ama!",
+          "audio": "assets/voices/scene03_005_karagoz.mp3",
+          "animation": "karagoz_grumble"
+        },
+        {
+          "id": "s03_d006",
+          "character": "hacivat",
+          "text": "Çok haklısın! İktisatçılar buna düşük talep esnekliği der. Kısa vadede petrolsüz kalınamadığı için küçük arz kesintileri bile fiyatı sert zıplatır.",
+          "audio": "assets/voices/scene03_006_hacivat.mp3",
+          "animation": "hacivat_lecture"
+        }
+      ]
+    },
+    {
+      "id": "scene_04",
+      "title": "1973 Petrol Krizi ve 1979 Petrol Şoku",
+      "description": "Tarihteki iki büyük petrol şoku (1973 ambargosu ve 1979 İran Devrimi), stagflasyon ve IEA ile EIA'nın kuruluşu ele alınır.",
+      "background": "assets/backgrounds/stage.png",
+      "characters": [
+        "assets/characters/hacivat.png",
+        "assets/characters/karagoz.png"
+      ],
+      "illustrations": [
+        "assets/illustrations/fuel-pump.png",
+        "assets/illustrations/world-map.png"
+      ],
+      "dialogues": [
+        {
+          "id": "s04_d001",
+          "character": "hacivat",
+          "text": "Tarihte petrolün dünyayı sarstığı iki büyük dönüm noktası vardır Karagözüm: 1973 Petrol Krizi ve 1979 İkinci Petrol Şoku.",
+          "audio": "assets/voices/scene04_001_hacivat.mp3",
+          "animation": "hacivat_serious"
+        },
+        {
+          "id": "s04_d002",
+          "character": "karagoz",
+          "text": "Aman Allahım, 1973'te ne olmuş da ortalık böyle karışmış? Bizim rahmetli dayı hep kuyruklardan bahsederdi.",
+          "audio": "assets/voices/scene04_002_karagoz.mp3",
+          "animation": "karagoz_curious"
+        },
+        {
+          "id": "s04_d003",
+          "character": "hacivat",
+          "text": "Ekim 1973'te Orta Doğu'daki savaş sonrası Arap petrol üreticileri ambargo uyguladı. Ham petrol fiyatı kısa sürede yaklaşık dört katına fırladı.",
+          "audio": "assets/voices/scene04_003_hacivat.mp3",
+          "animation": "hacivat_point_map"
+        },
+        {
+          "id": "s04_d004",
+          "character": "karagoz",
+          "text": "Dört katı mı? Benim maaş yerin dibine girerken fatura göğe çıktı desene! Peki 1979'da niye bir daha vurdu bu şok?",
+          "audio": "assets/voices/scene04_004_karagoz.mp3",
+          "animation": "karagoz_shocked"
+        },
+        {
+          "id": "s04_d005",
+          "character": "hacivat",
+          "text": "1979'daki İran Devrimi üretimi aksatınca panik alımları başladı. Batı ekonomileri hem durgunluk hem yüksek enflasyon, yani stagflasyon yaşadı.",
+          "audio": "assets/voices/scene04_005_hacivat.mp3",
+          "animation": "hacivat_explain"
+        },
+        {
+          "id": "s04_d006",
+          "character": "karagoz",
+          "text": "Akıllanmışlardır herhalde! İşte bu krizler yüzünden ülkeler acil durum stokları tutsun diye Uluslararası Enerji Ajansı kurulmuş değil mi?",
+          "audio": "assets/voices/scene04_006_karagoz.mp3",
+          "animation": "karagoz_wise"
+        }
+      ]
+    },
+    {
+      "id": "scene_05",
+      "title": "OPEC, Jeopolitik Gelişmeler ve Petrol Arzı",
+      "description": "1960'ta Bağdat'ta kurulan OPEC'in rolü, üretim kotaları ve jeopolitik gerilimlerin küresel petrol arzına etkisi incelenir.",
+      "background": "assets/backgrounds/stage.png",
+      "characters": [
+        "assets/characters/hacivat.png",
+        "assets/characters/karagoz.png"
+      ],
+      "illustrations": [
+        "assets/illustrations/world-map.png",
+        "assets/illustrations/tanker.png",
+        "assets/illustrations/oil-pump.png"
+      ],
+      "dialogues": [
+        {
+          "id": "s05_d001",
+          "character": "karagoz",
+          "text": "Hacı Cavcav, televizyonda hep OPEC toplandı, kota kıstı diye konuşuyorlar. Kimdir bu OPEC, mahalle derneği mi?",
+          "audio": "assets/voices/scene05_001_karagoz.mp3",
+          "animation": "karagoz_curious"
+        },
+        {
+          "id": "s05_d002",
+          "character": "hacivat",
+          "text": "OPEC, 1960 yılında Bağdat'ta beş kurucu ülkenin bir araya gelmesiyle kurulan Petrol İhraç Eden Ülkeler Örgütü'dür Karagözüm.",
+          "audio": "assets/voices/scene05_002_hacivat.mp3",
+          "animation": "hacivat_explain"
+        },
+        {
+          "id": "s05_d003",
+          "character": "karagoz",
+          "text": "Yani büyük üreticiler aynı masaya oturup musluğu ne kadar açıp ne kadar kısacaklarına mı karar veriyorlar?",
+          "audio": "assets/voices/scene05_003_karagoz.mp3",
+          "animation": "karagoz_gesture"
+        },
+        {
+          "id": "s05_d004",
+          "character": "hacivat",
+          "text": "Çok doğru! Üretim kotalarıyla arzı düzenleyerek piyasada istikrar sağlamayı amaçlarlar. Ancak jeopolitik gerilimler de arzı etkiler.",
+          "audio": "assets/voices/scene05_004_hacivat.mp3",
+          "animation": "hacivat_point_map"
+        },
+        {
+          "id": "s05_d005",
+          "character": "karagoz",
+          "text": "Tabii ya! Deniz boğazlarında bir tanker beklese ya da bir bölgede kriz çıksa, bizim buradaki piyasa hemen hop oturup hop kalkıyor!",
+          "audio": "assets/voices/scene05_005_karagoz.mp3",
+          "animation": "karagoz_excited"
+        },
+        {
+          "id": "s05_d006",
+          "character": "hacivat",
+          "text": "Çünkü enerji ticareti küresel bir ağdır. Uzak bir coğrafyadaki arz riski bile vadeli işlem piyasalarında fiyatları anında etkiler.",
+          "audio": "assets/voices/scene05_006_hacivat.mp3",
+          "animation": "hacivat_confirm"
+        }
+      ]
+    },
+    {
+      "id": "scene_06",
+      "title": "Taşımacılık ve Üretim Maliyetleri",
+      "description": "Petrol fiyatlarındaki artışın deniz ve kara taşımacılığı ile fabrika üretim maliyetlerini nasıl yukarı çektiği anlatılır.",
+      "background": "assets/backgrounds/stage.png",
+      "characters": [
+        "assets/characters/hacivat.png",
+        "assets/characters/karagoz.png"
+      ],
+      "illustrations": [
+        "assets/illustrations/tanker.png",
+        "assets/illustrations/truck.png",
+        "assets/illustrations/factory.png"
+      ],
+      "dialogues": [
+        {
+          "id": "s06_d001",
+          "character": "karagoz",
+          "text": "Hacı Cavcav, benim arabam yok ki! Akaryakıt zamlanınca bana ne, ben zaten tabanvay geziyorum!",
+          "audio": "assets/voices/scene06_001_karagoz.mp3",
+          "animation": "karagoz_boast"
+        },
+        {
+          "id": "s06_d002",
+          "character": "hacivat",
+          "text": "Öyle deme Karagözüm! Yediğin domatesi tarladan hale getiren kamyon, denizleri aşan yük gemileri hep akaryakıtla çalışır.",
+          "audio": "assets/voices/scene06_002_hacivat.mp3",
+          "animation": "hacivat_explain"
+        },
+        {
+          "id": "s06_d003",
+          "character": "karagoz",
+          "text": "Eyvah! Kamyonun deposu pahalanınca domates de kamyonda birinci sınıf yolcu gibi bilet parası mı ödüyor yani?",
+          "audio": "assets/voices/scene06_003_karagoz.mp3",
+          "animation": "karagoz_surprised"
+        },
+        {
+          "id": "s06_d004",
+          "character": "hacivat",
+          "text": "Güzel benzetme! Üstelik fabrikalardaki makinelerin enerjisi, plastik ambalajlar ve kimyasal girdiler de petrole bağlı olduğu için üretim maliyeti artar.",
+          "audio": "assets/voices/scene06_004_hacivat.mp3",
+          "animation": "hacivat_gesture"
+        },
+        {
+          "id": "s06_d005",
+          "character": "karagoz",
+          "text": "Demek ki ben yürüsem bile sırtımdaki ceket, elimdeki poşet ve masamdaki ekmek o zammı sırtlayıp bana getiriyor!",
+          "audio": "assets/voices/scene06_005_karagoz.mp3",
+          "animation": "karagoz_sad"
+        },
+        {
+          "id": "s06_d006",
+          "character": "hacivat",
+          "text": "İşte bu yüzden iktisatta enerji maliyetleri tüm sektörlere yayılan temel bir girdi maliyeti olarak kabul edilir.",
+          "audio": "assets/voices/scene06_006_hacivat.mp3",
+          "animation": "hacivat_confirm"
+        }
+      ]
+    },
+    {
+      "id": "scene_07",
+      "title": "Enflasyon ve Tüketicilerin Alım Gücü",
+      "description": "Maliyet enflasyonunun market sepetine ve hanehalkı bütçesine (alım gücüne) yansıması açıklanır.",
+      "background": "assets/backgrounds/stage.png",
+      "characters": [
+        "assets/characters/hacivat.png",
+        "assets/characters/karagoz.png"
+      ],
+      "illustrations": [
+        "assets/illustrations/shopping-basket.png",
+        "assets/illustrations/wallet.png"
+      ],
+      "dialogues": [
+        {
+          "id": "s07_d001",
+          "character": "hacivat",
+          "text": "Taşıma ve üretim maliyetleri yükselince üreticiler bu artışı ürün fiyatlarına yansıtır. Buna iktisatta maliyet enflasyonu denir.",
+          "audio": "assets/voices/scene07_001_hacivat.mp3",
+          "animation": "hacivat_lecture"
+        },
+        {
+          "id": "s07_d002",
+          "character": "karagoz",
+          "text": "Adı pek süslüymüş ama benim cüzdana hiç yakışmıyor Hacı Cavcav! Geçen ay dolan pazar sepeti bu ay yarım kalıyor.",
+          "audio": "assets/voices/scene07_002_karagoz.mp3",
+          "animation": "karagoz_grumble"
+        },
+        {
+          "id": "s07_d003",
+          "character": "hacivat",
+          "text": "Çünkü enerji şokları fiyatlar genel düzeyini yukarı çekerken gelirler aynı hızda artmazsa tüketicinin reel alım gücü düşer.",
+          "audio": "assets/voices/scene07_003_hacivat.mp3",
+          "animation": "hacivat_explain"
+        },
+        {
+          "id": "s07_d004",
+          "character": "karagoz",
+          "text": "Sorma! Eskiden cüzdanı açınca içinden bereket taşardı, şimdi açıyorum ki yankı yapıyor: Alım gücüüü, neredesiiin?",
+          "audio": "assets/voices/scene07_004_karagoz.mp3",
+          "animation": "karagoz_laugh"
+        },
+        {
+          "id": "s07_d005",
+          "character": "hacivat",
+          "text": "Merkez bankaları da bu yüzden enerji fiyatlarındaki kalıcı artışları enflasyon raporlarında yakından izler ve fiyat istikrarını korumaya çalışır.",
+          "audio": "assets/voices/scene07_005_hacivat.mp3",
+          "animation": "hacivat_serious"
+        },
+        {
+          "id": "s07_d006",
+          "character": "karagoz",
+          "text": "İyi hoş da, petrol kuyusundan çıkan bir damla bizim bakkalın etiketine nasıl bu kadar hızlı sıçrıyor, hâlâ hayret ediyorum!",
+          "audio": "assets/voices/scene07_006_karagoz.mp3",
+          "animation": "karagoz_confused"
+        }
+      ]
+    },
+    {
+      "id": "scene_08",
+      "title": "Petrolün Türkiye Ekonomisine Etkileri",
+      "description": "Enerji ithalatçısı olan Türkiye'de petrol fiyatlarının dış ticaret dengesi, cari açık ve enflasyon üzerindeki etkisi TCMB ve IMF çerçevesinde anlatılır.",
+      "background": "assets/backgrounds/stage.png",
+      "characters": [
+        "assets/characters/hacivat.png",
+        "assets/characters/karagoz.png"
+      ],
+      "illustrations": [
+        "assets/illustrations/turkey-map.png",
+        "assets/illustrations/wallet.png",
+        "assets/illustrations/tanker.png"
+      ],
+      "dialogues": [
+        {
+          "id": "s08_d001",
+          "character": "karagoz",
+          "text": "Dünyayı anladık da Hacı Cavcav, bu işin ucu bizim memlekete, Türkiye ekonomisine nasıl dokunuyor?",
+          "audio": "assets/voices/scene08_001_karagoz.mp3",
+          "animation": "karagoz_curious"
+        },
+        {
+          "id": "s08_d002",
+          "character": "hacivat",
+          "text": "Türkiye, birincil enerji ihtiyacının yaklaşık dörtte üçünü ithal eden bir ülkedir Karagözüm. Bu yüzden küresel petrol fiyatları bizi doğrudan etkiler.",
+          "audio": "assets/voices/scene08_002_hacivat.mp3",
+          "animation": "hacivat_point_map"
+        },
+        {
+          "id": "s08_d003",
+          "character": "karagoz",
+          "text": "Yani dışarıdan dövizle petrol aldığımız için fiyat yükselince kasadan çıkan döviz de büyüyor öyle mi?",
+          "audio": "assets/voices/scene08_003_karagoz.mp3",
+          "animation": "karagoz_aha"
+        },
+        {
+          "id": "s08_d004",
+          "character": "hacivat",
+          "text": "Tam üstüne bastın! TCMB ve IMF analizleri, enerji ithalatı faturasının dış ticaret açığımızın ve cari açığın en büyük belirleyicilerinden biri olduğunu gösterir.",
+          "audio": "assets/voices/scene08_004_hacivat.mp3",
+          "animation": "hacivat_explain"
+        },
+        {
+          "id": "s08_d005",
+          "character": "karagoz",
+          "text": "Desene petrol pahalanınca hem cari açık büyüyor hem de içeride fiyatlar ısınıyor! İki taraflı kıskaç gibi mübarek.",
+          "audio": "assets/voices/scene08_005_karagoz.mp3",
+          "animation": "karagoz_shocked"
+        },
+        {
+          "id": "s08_d006",
+          "character": "hacivat",
+          "text": "Kesinlikle. Enerji bağımlılığını azaltmak, bu yüzden yalnızca çevresel değil, Türkiye için doğrudan makroekonomik bir güvenlik meselesidir.",
+          "audio": "assets/voices/scene08_006_hacivat.mp3",
+          "animation": "hacivat_confirm"
+        }
+      ]
+    },
+    {
+      "id": "scene_09",
+      "title": "Yenilenebilir Enerji ve Elektrikli Araçlar",
+      "description": "Güneş, rüzgar ve elektrikli araçların petrol talebini nasıl dönüştürdüğü IEA Dünya Enerji Görünümü verileriyle anlatılır.",
+      "background": "assets/backgrounds/stage.png",
+      "characters": [
+        "assets/characters/hacivat.png",
+        "assets/characters/karagoz.png"
+      ],
+      "illustrations": [
+        "assets/illustrations/solar-panel.png",
+        "assets/illustrations/wind-turbine.png",
+        "assets/illustrations/electric-car.png"
+      ],
+      "dialogues": [
+        {
+          "id": "s09_d001",
+          "character": "karagoz",
+          "text": "Eee Hacı Cavcav, hep karamsar konuştuk! Bu kara altının elinden kurtulmanın hiç mi çaresi yok?",
+          "audio": "assets/voices/scene09_001_karagoz.mp3",
+          "animation": "karagoz_hopeful"
+        },
+        {
+          "id": "s09_d002",
+          "character": "hacivat",
+          "text": "Olmaz olur mu Karagözüm! Güneş panelleri, rüzgar türbinleri ve elektrikli araçlar küresel enerji haritasını hızla dönüştürüyor.",
+          "audio": "assets/voices/scene09_002_hacivat.mp3",
+          "animation": "hacivat_excited"
+        },
+        {
+          "id": "s09_d003",
+          "character": "karagoz",
+          "text": "Bak şu sessiz elektrikli arabalara! Geçen biri arkamdan geldi, sesi çıkmayınca ben de yürüyen dolap sandım!",
+          "audio": "assets/voices/scene09_003_karagoz.mp3",
+          "animation": "karagoz_laugh"
+        },
+        {
+          "id": "s09_d004",
+          "character": "hacivat",
+          "text": "Uluslararası Enerji Ajansı'na göre elektrikli araçlar içten yanmalı motorlardan çok daha verimli ve her gün milyonlarca varil petrol talebini azaltıyor.",
+          "audio": "assets/voices/scene09_004_hacivat.mp3",
+          "animation": "hacivat_explain"
+        },
+        {
+          "id": "s09_d005",
+          "character": "karagoz",
+          "text": "Güneş bedava, rüzgar bedava! Çatıya paneli koyduk mu dışarıdan gelen petrol faturalarını da epey hafifletiriz o zaman.",
+          "audio": "assets/voices/scene09_005_karagoz.mp3",
+          "animation": "karagoz_nod"
+        },
+        {
+          "id": "s09_d006",
+          "character": "hacivat",
+          "text": "Doğru, fakat petrokimya ve ağır taşımacılık nedeniyle dönüşüm bir gecede olmaz. Yine de temiz enerji geleceğin en güçlü sigortasıdır.",
+          "audio": "assets/voices/scene09_006_hacivat.mp3",
+          "animation": "hacivat_confirm"
+        }
+      ]
+    },
+    {
+      "id": "scene_10",
+      "title": "Genel Değerlendirme ve Mizahi Kapanış",
+      "description": "Tüm konular özetlenir; Karagöz ile Hacivat geleneksel gölge oyunu üslubuyla seyircilere veda eder.",
+      "background": "assets/backgrounds/stage.png",
+      "characters": [
+        "assets/characters/hacivat.png",
+        "assets/characters/karagoz.png"
+      ],
+      "illustrations": [
+        "assets/illustrations/world-map.png",
+        "assets/illustrations/solar-panel.png",
+        "assets/illustrations/oil-barrel.png"
+      ],
+      "dialogues": [
+        {
+          "id": "s10_d001",
+          "character": "hacivat",
+          "text": "Gördüğün gibi Karagözüm; petrol krizleri bize enerjide çeşitliliğin, verimliliğin ve yerli kaynakların ne kadar hayati olduğunu öğretti.",
+          "audio": "assets/voices/scene10_001_hacivat.mp3",
+          "animation": "hacivat_summarize"
+        },
+        {
+          "id": "s10_d002",
+          "character": "karagoz",
+          "text": "Hem nasıl öğretti! Meğer petrol sadece araba deposu değilmiş; dünya siyasetinden mutfak sepetine kadar her şeyle bağlantılıymış.",
+          "audio": "assets/voices/scene10_002_karagoz.mp3",
+          "animation": "karagoz_wise"
+        },
+        {
+          "id": "s10_d003",
+          "character": "hacivat",
+          "text": "Ekonomiyi doğru okumak isteyen her yurttaş, enerji piyasalarındaki arz, talep ve enflasyon zincirini bilmelidir.",
+          "audio": "assets/voices/scene10_003_hacivat.mp3",
+          "animation": "hacivat_confirm"
+        },
+        {
+          "id": "s10_d004",
+          "character": "karagoz",
+          "text": "Ben şimdiden önlemimi aldım Hacı Cavcav! Evin balkonuna minik bir rüzgar gülü taktım, elektrik üretip çay demleyeceğim.",
+          "audio": "assets/voices/scene10_004_karagoz.mp3",
+          "animation": "karagoz_laugh"
+        },
+        {
+          "id": "s10_d005",
+          "character": "hacivat",
+          "text": "Senin o neşeli aklın bize her daim enerji verir Karagözüm! Yıktın perdeyi eyledin viran, varayım sahibine haber vereyim heman!",
+          "audio": "assets/voices/scene10_005_hacivat.mp3",
+          "animation": "hacivat_farewell"
+        },
+        {
+          "id": "s10_d006",
+          "character": "karagoz",
+          "text": "Her ne kadar sürç-i lisan ettikse affola! Enerjiniz bol, bütçeniz bereketli, neşeniz daim olsun efendim!",
+          "audio": "assets/voices/scene10_006_karagoz.mp3",
+          "animation": "karagoz_farewell"
+        }
+      ]
+    }
+  ]
+}
